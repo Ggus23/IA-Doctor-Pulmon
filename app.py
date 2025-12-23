@@ -60,6 +60,8 @@ if __name__ == '__main__':
     # Iniciar el asistente en un hilo separado
     from threading import Thread
     from asistente import iniciar_asistente
+import utils.transport
+import utils.session
     Thread(target=iniciar_asistente, kwargs={'app_url': 'http://localhost:8080'}, daemon=True).start()
 
     print("🌐 Iniciando servidor Flask...")
